@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readly Blog - Page 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="Images/Logo.png" alt="Readly Logo" class="logo-icon">
+                <span class="logo-text">Readly</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Blog</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="subscribe-btn" onclick="window.location.href='subscribe.html'">Subscribe</button>
+            </div>
+        </nav>
+
+        <main class="hero hero-split">
+            <div class="hero-content">
+                <span class="category-badge">Technology</span>
+                <h1 class="hero-title">The Future of Modern Web Development: Trends to Watch in 2026</h1>
+                <p class="hero-description">Explore the cutting-edge technologies and methodologies shaping the future
+                    of web development and how they'll impact your projects.</p>
+
+                <div class="hero-meta">
+                    <img src="Images/Alex Rivera.png" alt="Alex Rivera" class="meta-avatar">
+                    <div class="meta-info">
+                        <span class="meta-name">Alex Rivera</span>
+                        <div class="meta-details">
+                            <span class="meta-date"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                    stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> Jan 3, 2026</span>
+                            <span class="meta-read-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                    stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 8 min read</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="read-article-btn" onclick="window.location.href='blog-post.html'">Read Article</button>
+            </div>
+            <div class="hero-image">
+                <img src="Images/The Future of Modern Web Development.png"
+                    alt="Abstract modern tunnels representing web development">
+            </div>
+        </main>
+
+        <div class="main-layout">
+            <div class="main-content">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Articles</h2>
+                </div>
+
+                <div class="articles-grid">
+                    <!-- Article 1 -->
+                    <a href="creating-stunning-visual-hierarchies.html"
+                        style="text-decoration: none; color: inherit; display: block;">
+                        <article class="article-card">
+                            <div class="card-image">
+                                <span class="badge">Design</span>
+                                <img src="Images/Creating Stunning Visual Hierarchies in UI Design.png"
+                                    alt="Creating Stunning Visual Hierarchies in UI Design">
+                            </div>
+                            <div class="card-content">
+                                <h3>Creating Stunning Visual Hierarchies in</h3>
+                                <p>Master the art of visual hierarchy to create interfaces that guide users naturally
+                                </p>
+                                <div class="card-meta">
+                                    <img src="Images/Jordan Chen.png" alt="Jordan Chen" class="meta-avatar-sm">
+                                    <div class="meta-info-sm">
+                                        <span class="meta-name-sm">Jordan Chen</span>
+                                        <div class="meta-details-sm">
+                                            <span class="meta-date-sm"><svg width="12" height="12" viewBox="0 0 24 24"
+                                                    fill="none" stroke="#6B7280" stroke-width="2">
+                                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                                </svg> Dec 20, 2025</span>
+                                            <span class="meta-read-time-sm"><svg width="12" height="12"
+                                                    viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                                </svg> 8 min read</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+
+                    <!-- Article 2 -->
+                    <a href="the-power-of-deep-work.html"
+                        style="text-decoration: none; color: inherit; display: block;">
+                        <article class="article-card">
+                            <div class="card-image">
+                                <span class="badge">Productivity</span>
+                                <img src="Images/The Power of Deep Work in a Distracted World.png"
+                                    alt="The Power of Deep Work in a Distracted World">
+                            </div>
+                            <div class="card-content">
+                                <h3>The Power of Deep Work in a Distracted</h3>
+                                <p>How to cultivate focus and achieve meaningful productivity in an age of constant</p>
+                                <div class="card-meta">
+                                    <img src="Images/Maya Patel.png" alt="Maya Patel" class="meta-avatar-sm">
+                                    <div class="meta-info-sm">
+                                        <span class="meta-name-sm">Maya Patel</span>
+                                        <div class="meta-details-sm">
+                                            <span class="meta-date-sm"><svg width="12" height="12" viewBox="0 0 24 24"
+                                                    fill="none" stroke="#6B7280" stroke-width="2">
+                                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                                </svg> Dec 18, 2025</span>
+                                            <span class="meta-read-time-sm"><svg width="12" height="12"
+                                                    viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2">
+                                                    <circle cx="12" cy="12" r="10"></circle>
+                                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                                </svg> 9 min read</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </a>
+                </div>
+
+                <div class="pagination">
+                    <a href="index.html" class="page-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg></a>
+                    <a href="index.html" class="page-btn">1</a>
+                    <a href="page2.html" class="page-btn active">2</a>
+                    <button class="page-btn" disabled style="opacity: 0.5; cursor: not-allowed;"><svg width="20"
+                            height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg></button>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <!-- Newsletter -->
+                <div class="widget">
+                    <h3 class="widget-title">Newsletter</h3>
+                    <p class="widget-desc">Get the latest articles delivered straight to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="your@email.com" class="newsletter-input" required>
+                        <button type="button" class="newsletter-btn"
+                            onclick="window.location.href='subscribe.html'">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Popular Posts -->
+                <div class="widget widget-white">
+                    <h3 class="widget-title">Popular Posts</h3>
+                    <div class="popular-posts-list">
+                        <a href="blog-post.html" class="popular-post-item">
+                            <img src="Images/The Future of Modern Web Development.png" alt="Future of Web">
+                            <div class="popular-post-info">
+                                <h4>The Future of Modern Web</h4>
+                                <span>Jan 3, 2026</span>
+                            </div>
+                        </a>
+                        <a href="mastering-minimalist-design.html" class="popular-post-item">
+                            <img src="Images/Mastering Minimalist Design.png" alt="Minimalist Design">
+                            <div class="popular-post-info">
+                                <h4>Mastering Minimalist Design:</h4>
+                                <span>Jan 2, 2026</span>
+                            </div>
+                        </a>
+                        <a href="10-morning-rituals.html" class="popular-post-item">
+                            <img src="Images/10 Morning Rituals That Will Transform Your Productivity.png"
+                                alt="Morning Rituals">
+                            <div class="popular-post-info">
+                                <h4>10 Morning Rituals That Will</h4>
+                                <span>Dec 30, 2025</span>
+                            </div>
+                        </a>
+                        <a href="building-scalable-applications.html" class="popular-post-item">
+                            <img src="Images/Building Scalable Applications_ Architecture Patterns.png"
+                                alt="Architecture Patterns">
+                            <div class="popular-post-info">
+                                <h4>Building Scalable Applications:</h4>
+                                <span>Dec 28, 2025</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="widget widget-white">
+                    <h3 class="widget-title">Categories</h3>
+                    <ul class="categories-list">
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Technology</div><span class="cat-count">24</span>
+                            </a></li>
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Design</div><span class="cat-count">18</span>
+                            </a></li>
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Productivity</div><span class="cat-count">15</span>
+                            </a></li>
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Development</div><span class="cat-count">32</span>
+                            </a></li>
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Business</div><span class="cat-count">12</span>
+                            </a></li>
+                        <li><a href="#">
+                                <div class="cat-left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z">
+                                        </path>
+                                        <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                    </svg> Lifestyle</div><span class="cat-count">9</span>
+                            </a></li>
+                    </ul>
+                </div>
+
+                <!-- Author Profile -->
+                <div class="widget author-profile">
+                    <img src="Images/Admin.png" alt="Sarah Mitchell" class="profile-avatar">
+                    <h3 class="profile-name">Sarah Mitchell</h3>
+                    <span class="profile-title">Founder & Editor</span>
+                    <p class="profile-bio">Passionate about sharing knowledge and helping others grow through insightful
+                        content.</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col logocol">
+                    <a href="index.html" class="footer-logo">
+                        <img src="Images/Logo.png" alt="Readly Logo" class="logo-icon">
+                        <span class="logo-text">Readly</span>
+                    </a>
+                    <p class="footer-description">A modern editorial platform for thoughtful readers and passionate
+                        writers.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="subscribe.html">Newsletter</a></li>
+                        <li><a href="#">Write for Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Advertise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright & Social Bar -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2026 Readly. All rights reserved.
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg></a>
+                    <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg></a>
+                    <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg></a>
+                    <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
